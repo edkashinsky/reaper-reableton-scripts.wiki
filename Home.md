@@ -16,3 +16,5 @@ Each script includes a free 14-day trial. To activate it, just follow the instal
 
 ## License 
 Your paid license key is valid for use on any computers that you personally own or use. Please note that if the key is shared with others, it will be deactivated and no refunds will be issued.
+
+Full End-User License Agreement is here: [https://github.com/edkashinsky/reaper-reableton-scripts/blob/master/EULA.md](https://github.com/edkashinsky/reaper-reableton-scripts/blob/master/EULA.md)
