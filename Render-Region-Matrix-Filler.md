@@ -18,7 +18,7 @@ Region Render Matrix Filler significantly speeds up the process of filling the R
 2. Open **Extensions** -> **ReaPack** -> **Browse Packages** in the menu bar
 3. Find and install **ek_Region Render Matrix Filler**
 4. Execute script **ek_Region Render Matrix Filler** in the action list
-5. Enter licence or start trial for 14 days and restart the script
+5. Enter licence or start trial for 14 days and restart the script. You can buy license key [here](https://ekscripts.gumroad.com/l/rrm-filler)
 
 
 # Main settings
