@@ -4,7 +4,7 @@ Region Render Matrix Filler significantly speeds up the process of filling the R
 
 ![Preview](https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/rrm-filler/image0.gif)
 
-# Features:
+# Features
 
 - Automatic track assignment in the Render Matrix based on settings
 - Optional automatic channel count detection based on region name
@@ -58,6 +58,7 @@ Selects the tracks that contain all items located within the region
 ### Per-item track 
 
 Similar to the previous mode, but each track containing an item within the region will be used individually for rendering. Useful in cases where each track within the region needs to be rendered separately.
+
 
 > ⚠️ **Note:** *For all modes except Per-item track, the script looks for a single common track in the track hierarchy. If no suitable track is found, the master track is used as the fallback.*
 >
