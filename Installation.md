@@ -1,5 +1,3 @@
-# Installation
-
 First, you need to install the required base modules. If they are already installed, you can skip this step.
 
 1. Install [ReaPack](https://reapack.com)
