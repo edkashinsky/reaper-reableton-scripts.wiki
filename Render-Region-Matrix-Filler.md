@@ -14,7 +14,7 @@ Region Render Matrix Filler significantly speeds up the process of filling the R
 
 # Installation
 
-1. Install [Core modules](Installation.md)
+1. Install [Core modules](https://github.com/edkashinsky/reaper-reableton-scripts/wiki/Installation)
 2. Open **Extensions** -> **ReaPack** -> **Browse Packages** in the menu bar
 3. Find and install **ek_Region Render Matrix Filler**
 4. Execute script **ek_Region Render Matrix Filler** in the action list
