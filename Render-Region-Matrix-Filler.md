@@ -2,7 +2,7 @@
 
 Region Render Matrix Filler significantly speeds up the process of filling the Render Matrix in REAPER, especially in projects with a large number of regions. It’s particularly useful for tasks like layer-based sound rendering, gameplay VO synced to video, voiceover exports, and other scenarios where batch rendering is needed.
 
-<img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/rrm-filler/image0.gif" width="500"/>
+![Preview](https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/rrm-filler/image0.gif)
 
 # Features:
 
@@ -101,10 +101,10 @@ You can also use this menu to rename the region or the track or to cancel overri
 
 Here is example:
 
-<img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/rrm-filler/image12.gif" width="500"/>
+![Preview](https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/rrm-filler/image12.gif)
 
 # Navigation
 
 You can also navigate between tracks and regions by clicking on them in the preview table
 
-<img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/rrm-filler/image10.gif" width="500"/>
+![Preview](https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/rrm-filler/image10.gif)
