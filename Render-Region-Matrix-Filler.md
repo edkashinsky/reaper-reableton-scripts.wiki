@@ -76,7 +76,7 @@ Instead of selecting the track that directly contains the items (as defined by t
 
 <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/rrm-filler/image7.png" width="500"/>
 
-## Start from top parent track
+## Invert hierarchy detection
 
 You can also invert the track hierarchy search. If this option is enabled, the selected track will be the topmost parent of the base track.
 
