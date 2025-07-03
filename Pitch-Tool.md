@@ -20,7 +20,7 @@ Pitch Tool is a script for REAPER that allows you to adjust pitch quickly and fl
 2. Open **Extensions** -> **ReaPack** -> **Browse Packages** in the menu bar
 3. Find and install **ek_Pitch Tool**
 4. Execute script **ek_Pitch Tool** in the action list
-5. Enter licence or start trial for 14 days and restart the script. You can buy license key [here](https://ekscripts.gumroad.com/l/pitch-tool)
+5. Enter licence or start trial for 14 days and restart the script. You can get license key [here](https://ekscripts.gumroad.com/l/pitch-tool). It's free!
 
 # Main workflow
 
