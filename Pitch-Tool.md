@@ -53,7 +53,7 @@ The script comes with an additional script — ek_Pitch Tool - Tooltip (backgrou
 
 ![Preview](https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/pitch-tool/image5.gif)
 
-# Theme customiza
+# Theme customization
 
 You can also adapt the appearance of the window to match your REAPER theme using the About menu option.
 
