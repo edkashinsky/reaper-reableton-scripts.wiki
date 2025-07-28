@@ -6,9 +6,10 @@
 Leave the routine behind — just focus on designing sound! 🎧
 
 ## About
-My name is Ed Kashinsky — I’m a composer and sound designer working in the game industry. In my spare time, I write scripts for REAPER. Most of them are free, and I’d be happy if they turn out to be useful to you.
+My name is Ed Kashinsky — I’m a composer and sound designer. In my spare time, I write scripts for REAPER.
 
-Some scripts are available for a small fee — this helps me grow and keep doing what I love.
+Most of them are free, and I’d be happy if they turn out to be useful to you. Some scripts are available for a small fee — this helps me grow and keep doing what I love.
+
 If you’d like to support the project, you can purchase a license or donate via [BuyMeACoffee](https://buymeacoffee.com/edkashinsky), [Boosty](https://boosty.to/edkashinsky/donate) or [PayPal](https://www.paypal.com/paypalme/kashinsky). Thank you!
 
 You can find paid scripts on [Gumroad](https://ekscripts.gumroad.com/).
