@@ -1,0 +1,1 @@
+Script uses ElevenLabs API to generate sound effects and inserts them into the project
