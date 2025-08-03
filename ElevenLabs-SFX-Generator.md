@@ -3,14 +3,14 @@ Simply enter a prompt describing the sound you want to create - whether it’s t
 
 [PICTURE]
 
-Installation
+# Installation
 To use the script, you’ll need an API key from Eleven Labs. You can obtain one at:
 https://elevenlabs.io/app/settings/api-keys
 Once you've created the key, paste it into the corresponding field in the script settings—and voilà!
 
 [PICTURE]
 
-Settings
+# Settings
 In the form, you can specify: 
 - Amount of variations - how many files to generate
 - Prompt influence - how strictly the script should follow the prompt (the higher the value, the less creative freedom and the more literal the result),
