@@ -1,4 +1,6 @@
-<img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/pitch-tool/preview.png" alt="Pitch tool preview" width="400"/>
+<p align="center">
+    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/pitch-tool/preview.png" alt="Pitch tool preview" width="300"/>
+</p>
 
 # Introduction
 
