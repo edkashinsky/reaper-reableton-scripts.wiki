@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/edge-silence-cropper/preview.png" alt="Pitch tool preview" width="300"/>
+    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/edge-silence-cropper/preview.png" alt="Pitch tool preview" width="320"/>
 </p>
 
 # Introduction
