@@ -18,6 +18,14 @@ This script allows you to trim silence from the edges of items using individual 
 - Preview mode directly in the Arrange View
 - Support for saving and using presets
 
+# Installation
+
+1. Install [Core modules](https://github.com/edkashinsky/reaper-reableton-scripts/wiki/Installation)
+2. Open **Extensions** -> **ReaPack** -> **Browse Packages** in the menu bar
+3. Find and install **ek_Edge silence cropper**
+4. Execute script **ek_Edge silence cropper** in the action list
+5. Enter licence or start trial for 14 days and restart the script. You can get license key on [Gumroad](https://ekscripts.gumroad.com/l/edge-silence-cropper).
+      
 # Modes
 
 The script provides different crop modes, which should be selected depending on the type of audio material.
