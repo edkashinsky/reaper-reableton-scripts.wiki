@@ -12,6 +12,14 @@ This script allows for convenient context-aware renaming of objects in REAPER. I
 * Advanced batch renaming tools, such as Replace Text, Add text as suffix/prefix, and Format
 * Context-aware wildcards that are easy to use and adapt to your current selection
 
+# Installation
+
+1. Install [Core modules](https://github.com/edkashinsky/reaper-reableton-scripts/wiki/Installation)
+2. Open **Extensions** -> **ReaPack** -> **Browse Packages** in the menu bar
+3. Find and install **ek_Smart renaming depending on focus**
+4. Execute script **ek_Smart renaming depending on focus** in the action list
+5. Enter licence or start trial for 14 days and restart the script. You can get license key on [Gumroad](https://ekscripts.gumroad.com/l/smart-renamer).
+   
 # Main workflow
 
 While working on the project, you can select various objects such as tracks, items, markers, and regions—either individually or multiple at once. The script will take the current context into account and highlight the selected element in real time.
