@@ -15,7 +15,7 @@ This script allows you to trim silence from the edges of items using individual 
 - Independent thresholds for the start and end of the item
 - Additional margins and fades for item start and end
 - Multiple cut detection modes: peak-based and RMS (absolute and relative values)
-- Preview mode directly in the Arrange View
+- Realtime preview mode directly in the Arrange View
 - Support for saving and using presets
 
 # Installation
