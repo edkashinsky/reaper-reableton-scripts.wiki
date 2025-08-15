@@ -57,25 +57,25 @@ Items can be given a snapping offset to suit your needs.
 
 ### Beginning of leading item
 
-<img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/smart-snap/image2.gif" alt="Smart Snap preview" width="120"/>
+<img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/smart-snap/image2.gif" alt="Smart Snap preview" width="300"/>
 
 The most basic method – the item snaps directly to the start of the marker.
 
 ### Snap offset of leading item
 
-<img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/smart-snap/image3.gif" alt="Smart Snap preview" width="120"/>
+<img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/smart-snap/image3.gif" alt="Smart Snap preview" width="300"/>
 
 The item snaps according to its snap offset.
 
 ### First cue marker in leading item
 
-<img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/smart-snap/image4.gif" alt="Smart Snap preview" width="120"/>
+<img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/smart-snap/image4.gif" alt="Smart Snap preview" width="300"/>
 
 The item snaps to its first cue marker.
 
 ### Peak of leading item
 
-<img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/smart-snap/image5.gif" alt="Smart Snap preview" width="120"/>
+<img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/smart-snap/image5.gif" alt="Smart Snap preview" width="300"/>
 
 The item snaps to its highest peak of loudness.
 
