@@ -4,7 +4,7 @@
 
 # Introduction
 
-ElevenLabs Audio Isolation – a script that removes background noise from voice recordings using the ElevenLabs service.
+ElevenLabs Voice Isolation – a script that removes background noise from voice recordings using the ElevenLabs service.
 
 # Installation
 
