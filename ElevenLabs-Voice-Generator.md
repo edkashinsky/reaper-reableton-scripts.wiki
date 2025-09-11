@@ -14,7 +14,7 @@ All content generation limits are defined on [the ElevenLabs side](https://eleve
 
 1. Install [Core modules](https://github.com/edkashinsky/reaper-reableton-scripts/wiki/Installation)
 2. Open **Extensions** -> **ReaPack** -> **Browse Packages** in the menu bar
-3. Find and install **ek_Generate SFX via ElevenLabs**
+3. Find and install **ek_Generate voice via ElevenLabs**
 4. Execute script **ek_Generate voice via ElevenLabs** in the action list
 5. Enter licence or start trial for 14 days and restart the script. You can get license key on [Gumroad](https://ekscripts.gumroad.com/l/ai-11-labs-sfx).
 6. To use the script, you’ll need an API key from Eleven Labs. You can obtain one at:
