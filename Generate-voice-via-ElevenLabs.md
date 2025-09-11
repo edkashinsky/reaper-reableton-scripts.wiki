@@ -7,4 +7,4 @@ All content generation limits are defined on [the ElevenLabs side](https://eleve
 The script has three main modes:
 * **Simple Text** – Generate voice directly from a text prompt.
 * **Take Text from Item Notes** – Use text from item notes as prompts, allowing multi-mode generation. Voices are written into a new take of each item.
-* * **Take Audio Voice from Items** – Recognize text from audio waveforms and replace it with a new take using the selected voice.
+* **Take Audio Voice from Items** – Recognize text from audio waveforms and replace it with a new take using the selected voice.
