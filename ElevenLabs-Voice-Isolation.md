@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/ai-11-labs-isolation/preview.png" alt="Pitch tool preview" width="550"/>
+    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/ai-11-labs-isolation/preview.png" alt="Pitch tool preview" width="450"/>
 </p>
 
 # Introduction
