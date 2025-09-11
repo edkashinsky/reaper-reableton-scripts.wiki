@@ -1,0 +1,1 @@
+ElevenLabs Speech-to-Text Translator – a script that converts voice recordings into text. It processes content from selected items and writes the transcription into their notes. This can be especially useful when working with voiceovers, dubbing, film, or video game production.
