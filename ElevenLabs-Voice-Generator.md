@@ -22,7 +22,7 @@ https://elevenlabs.io/app/settings/api-keys
 7. Create key and enable following access: **Text to Speech**, **Speech to Speech**, **Voice: Write**, **Models: Read**, **User: Read**
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/ai-11-labs-voice/image0.png" alt="Pitch tool preview" width="500"/>
+    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/ai-11-labs-voice/image0.png" alt="Pitch tool preview" width="400"/>
 </p>
 
 # Features
@@ -37,5 +37,5 @@ The script has three main modes:
 A Voice Manager is also included. With it, you can generate a voice from a text prompt or clone one from an audio sample taken from an item.
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/ai-11-labs-voice/image1.png" alt="Pitch tool preview" width="500"/>
+    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/ai-11-labs-voice/image1.png" alt="Pitch tool preview" width="550"/>
 </p>
