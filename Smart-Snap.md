@@ -8,7 +8,7 @@ The script helps you quickly and intuitively snap selected items to markers or r
 It offers multiple operation modes, making it easy to use in different scenarios.
 
 # Features
-* Snaping of selected items to the desired regions or markers with different behaviors depending on the needs
+* Snaping of selected items to the desired regions or markers with different behaviours depending on the needs
 * Ability to control the binding offset — for example, the first cue marker, snap offset, or the position of the peak volume value
 * Provides flexible options for automatically selecting the starting marker/region number: by mouse position, the first selected item, or the edit cursor position
 
