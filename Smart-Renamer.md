@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/smart-renamer/preview.png" alt="Smart Renamer preview" width="450"/>
+    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/smart-renamer/preview.png" alt="Smart Renamer preview" width="400"/>
 </p>
 
 # Introduction

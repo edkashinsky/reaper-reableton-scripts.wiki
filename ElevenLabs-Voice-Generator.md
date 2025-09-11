@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/ai-11-labs-voice/preview.png" alt="ElevenLabs-Voice-Generator preview" width="550"/>
+    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/ai-11-labs-voice/preview.png" alt="ElevenLabs-Voice-Generator preview" width="450"/>
 </p>
 
 # Introduction
