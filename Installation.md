@@ -26,9 +26,9 @@ If you experience internet connection issues, you can use the **offline authoriz
      <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/core/license_preview.png" alt="License" width="500"/>
 </p>
 
-## About poppup
+## About popup
 
-Each script includes an About window, where you can:
+Each script includes an About popup, where you can:
 * Learn more about the script
 * Report a bug
 * Adjust general visual settings, such as **Theme**, **Font size** and **Close window after action**
