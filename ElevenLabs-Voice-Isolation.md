@@ -1,10 +1,10 @@
 <p align="center">
-    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/ai-11-labs-isolation/preview.png" alt="Pitch tool preview" width="450"/>
+    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/ai-11-labs-isolation/preview.png" alt="Voice isolation" width="450"/>
 </p>
 
 # Introduction
 
-ElevenLabs Voice Isolation – a script that removes background noise from voice recordings using the ElevenLabs service.
+A simple script that removes background noise from voice recordings using the (ElevenLabs)[https://elevenlabs.io/voice-isolator] service.
 
 # Installation
 
@@ -16,3 +16,25 @@ ElevenLabs Voice Isolation – a script that removes background noise from voice
 6. To use the script, you’ll need an API key from Eleven Labs. You can obtain one at:
 https://elevenlabs.io/app/settings/api-keys
 1. Create key and enable following access: **Audio Isolation**, **User: Read**
+
+<p align="center">
+    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/ai-11-labs-isolation/image0.png" alt="Voice isolation" width="500"/>
+</p>
+
+
+# Workflow
+
+The script is very straightforward — just select the items you want to clean from background noise and run the script.
+
+You can open the settings window by hovering over the transport bar and running the script.
+
+![Preview](https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/ai-11-labs-isolation/image1.gif)
+
+# Settings
+
+The script includes a settings popup where you can configure the following options:
+
+* **API Key** – your key for accessing the service API.
+* **Quota Warning** – an extra safeguard against overly large requests. If your generation request exceeds the specified number of characters, the script will ask you to confirm before sending it to the API. Zero means no warning.
+
+Additionally, the script allows you to check your subscription balance directly from REAPER. Simply click **Check Balance**.
