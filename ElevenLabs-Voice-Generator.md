@@ -37,9 +37,7 @@ The script has three main modes:
 
 The service offers a vast library of uploaded professional voices, so you're sure to find something that fits your needs. The script also includes an amazing feature for finding a voice by audio sample. Simply select an item with voice and click the **Find Similar** button next to the search bar.
 
-<p align="center">
-    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/ai-11-labs-voice/image5.png" alt="Pitch tool preview" width="750"/>
-</p>
+![Preview](https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/ai-11-labs-voice/image5.png)
 
 # Models
 
