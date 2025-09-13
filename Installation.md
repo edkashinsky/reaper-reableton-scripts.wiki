@@ -17,7 +17,7 @@ https://raw.githubusercontent.com/edkashinsky/reaper-reableton-scripts/master/in
 
 ## Licence popup
 
-Some scripts require a license. To get one, go to the [Gumroad](https://ekscripts.gumroad.com) page, click **Want**, and you'll receive the license by email. The process only takes a couple of minutes.
+Some scripts require a license. To get one, go to the [Gumroad](https://ekscripts.gumroad.com) page, click **Add to card** for script you like, and you'll receive the license by email. Most scripts are free, but by donating you help me keep creating useful tools.
 
 You can also try the script by selecting **Start Trial**, which gives you full access for 14 days.
 If you experience internet connection issues, you can use the **offline authorization** option. To do this, send an email to [ek.scripts@hotmail.com](mailto:ek.scripts@hotmail.com) requesting a key and include your email address.
