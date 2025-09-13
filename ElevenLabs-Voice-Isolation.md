@@ -4,7 +4,7 @@
 
 # Introduction
 
-A simple script that removes background noise from voice recordings using the (ElevenLabs)[https://elevenlabs.io/voice-isolator] service.
+A simple script that removes background noise from voice recordings using the [ElevenLabs](https://elevenlabs.io/voice-isolator) service.
 
 # Installation
 
