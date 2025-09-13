@@ -30,9 +30,7 @@ The script is very straightforward — just select the items you want to clean f
 
 # Settings
 
-You can open the settings window by hovering over the transport bar and running the script.
-
-The script includes a settings popup where you can configure the following options:
+You can open the settings window by hovering over the transport bar and running the script. The script includes a settings popup where you can configure the following options:
 
 * **API Key** – your key for accessing the service API.
 * **Quota Warning** – an extra safeguard against overly large requests. If any of your selected items exceeds the duration specified in this setting, the script will warn you about the large request to the API. Zero means no warning.
