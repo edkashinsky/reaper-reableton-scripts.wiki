@@ -35,6 +35,12 @@ The script has three main modes:
 * **Take Text from Item Notes** – Use text from item notes as prompts, allowing multi-mode generation. Voices are written into a new take of each item.
 * **Take Audio Voice from Items** – Recognize text from audio waveforms and replace it with a new take using the selected voice.
 
+The service offers a vast library of uploaded professional voices, so you're sure to find something that fits your needs. The script also includes an amazing feature for finding a voice by audio sample. Simply select an item with voice and click the **Find Similar** button next to the search bar.
+
+<p align="center">
+    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/ai-11-labs-voice/image5.png" alt="Pitch tool preview" width="750"/>
+</p>
+
 # Models
 
 ElevenLabs offers several models for voice generation. Each model has its own generation settings — feel free to tweak them to get results that better suit your needs.
