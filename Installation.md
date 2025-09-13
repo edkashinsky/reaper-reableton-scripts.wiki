@@ -15,7 +15,18 @@ https://raw.githubusercontent.com/edkashinsky/reaper-reableton-scripts/master/in
 8. Install script **ek_Core functions**, because many of scripts require this base script with common functions 
 9. From time to time please execute **Extensions** -> **ReaPack** -> **Synchronize Packages** to get new versions of scripts.
 
-## About
+## Licence popup
+
+Some scripts require a license. To get one, go to the [Gumroad](https://ekscripts.gumroad.com) page, click **Want**, and you'll receive the license by email. The process only takes a couple of minutes.
+
+You can also try the script by selecting **Start Trial**, which gives you full access for 14 days.
+If you experience internet connection issues, you can use the **offline authorization** option. To do this, send an email to [ek.scripts@hotmail.com](mailto:ek.scripts@hotmail.com) requesting a key and include your email address.
+
+<p align="center">
+     <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/core/license_preview.png" alt="License" width="500"/>
+</p>
+
+## About poppup
 
 Each script includes an About window, where you can:
 * Learn more about the script
@@ -28,9 +39,9 @@ Each script includes an About window, where you can:
 
 ## Navigation
 
-You can navigate using the standard Tab / Shift+Tab shortcut or with the Left/Right arrow keys.
-The Up/Down arrow keys change the value in the selected field (except text fields).
-Press Enter to run the script’s main action, and use Ctrl (Cmd)+Enter to insert a new line in a text field.
+You can navigate using the standard **Tab / Shift+Tab** shortcut or with the **Left / Right arrow keys**.
+The **Up / Down arrow keys** change the value in the selected field (except text fields).
+Press **Enter** to run the script's main action, and use **Ctrl(Cmd) + Enter** to insert a new line in a text field.
 
 <p align="center">
     <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/core/navigation.gif" alt="Navigation example" width="300"/>
