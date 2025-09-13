@@ -48,7 +48,7 @@ Starting with **version 3**, a more advanced prompt mode was introduced, allowin
     <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/ai-11-labs-voice/image1.png" alt="Pitch tool preview" width="550"/>
 </p>
 
-The service also lets you create your own voices, so the script includes a dedicated Voice Manager with two modes:
+The service also lets you create your own voices, so the script includes a dedicated **Voice Manager** with two creation modes:
 * **Design a voice** from a text prompt (available with the free plan)
 * **Clone a voice** from an audio recording
 
