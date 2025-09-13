@@ -7,8 +7,11 @@
 ElevenLabs Voice Generator – a script that lets you generate voices from text prompts using the [ElevenLabs](https://elevenlabs.io) service.
 The script acts as a wrapper for the ElevenLabs API, sending requests and importing the generated audio directly into REAPER.
 
-To use it, you’ll need to [create an API key](https://elevenlabs.io/app/developers/api-keys).
-All content generation limits are defined on [the ElevenLabs side](https://elevenlabs.io/pricing).
+All content generation limits are defined on the [ElevenLabs side](https://elevenlabs.io/pricing).
+
+<p align="center">
+    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/ai-11-labs-voice/image2.gif" alt="ElevenLabs-Voice-Generator preview" width="700"/>
+</p>
 
 # Installation
 
@@ -17,8 +20,7 @@ All content generation limits are defined on [the ElevenLabs side](https://eleve
 3. Find and install **ek_Generate voice via ElevenLabs**
 4. Execute script **ek_Generate voice via ElevenLabs** in the action list
 5. Enter licence or start trial for 14 days and restart the script. You can get license key on [Gumroad](https://ekscripts.gumroad.com/l/ai-11-labs-sfx).
-6. To use the script, you’ll need an API key from Eleven Labs. You can obtain one at:
-https://elevenlabs.io/app/settings/api-keys
+6. To use the script, you’ll need an API key from Eleven Labs. You can obtain one at: https://elevenlabs.io/app/settings/api-keys
 7. Create key and enable following access: **Text to Speech**, **Speech to Speech**, **Voice: Write**, **Models: Read**, **User: Read**
 
 <p align="center">
