@@ -26,15 +26,15 @@ https://elevenlabs.io/app/settings/api-keys
 
 The script is very straightforward — just select the items you want to clean from background noise and run the script.
 
-You can open the settings window by hovering over the transport bar and running the script.
-
 ![Preview](https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/ai-11-labs-isolation/image1.gif)
 
 # Settings
 
+You can open the settings window by hovering over the transport bar and running the script.
+
 The script includes a settings popup where you can configure the following options:
 
 * **API Key** – your key for accessing the service API.
-* **Quota Warning** – an extra safeguard against overly large requests. If your generation request exceeds the specified number of characters, the script will ask you to confirm before sending it to the API. Zero means no warning.
+* **Quota Warning** – an extra safeguard against overly large requests. If any of your selected items exceeds the duration specified in this setting, the script will warn you about the large request to the API. Zero means no warning.
 
 Additionally, the script allows you to check your subscription balance directly from REAPER. Simply click **Check Balance**.
