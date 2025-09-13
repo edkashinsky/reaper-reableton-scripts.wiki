@@ -14,3 +14,24 @@ https://raw.githubusercontent.com/edkashinsky/reaper-reableton-scripts/master/in
 7. Done! You can find all new scripts in **Extensions** -> **ReaPack** -> **Browse Packages**
 8. Install script **ek_Core functions**, because many of scripts require this base script with common functions 
 9. From time to time please execute **Extensions** -> **ReaPack** -> **Synchronize Packages** to get new versions of scripts.
+
+## About
+
+Each script includes an About window, where you can:
+* Learn more about the script
+* Report a bug
+* Adjust general visual settings, such as **Theme**, **Font size** and **Close window after action**
+
+<p align="center">
+     <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/core/about_preview.png" alt="About" width="500"/>
+</p>
+
+## Navigation
+
+You can navigate using the standard Tab / Shift+Tab shortcut or with the Left/Right arrow keys.
+The Up/Down arrow keys change the value in the selected field (except text fields).
+Press Enter to run the script’s main action, and use Ctrl (Cmd)+Enter to insert a new line in a text field.
+
+<p align="center">
+    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/core/navigation.gif" alt="Navigation example" width="300"/>
+</p>
