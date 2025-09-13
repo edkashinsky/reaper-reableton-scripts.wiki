@@ -69,3 +69,20 @@ Here, you can also manage your voices — edit or delete them.
 <p align="center">
     <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/ai-11-labs-voice/image4.gif" alt="ElevenLabs-Voice-Generator preview" width="700"/>
 </p>
+
+## Settings
+
+The script includes a settings popup where you can configure the following options:
+* **API Key** – your key for accessing the service API.
+* **Output Format** – the format in which audio will be generated. Keep in mind that quality depends on your subscription plan. By default, the free plan only supports MP3 at 44.1 kHz, 128 kbps.
+* **Similarity Threshold** – sensitivity for searching similar voices by audio sample. The lower the value, the closer the match.
+* **Quota Warning** – an extra safeguard against overly large requests. If your generation request exceeds the specified number of characters, the script will ask you to confirm before sending it to the API. Zero means no warning
+* **Remove Background Noise** – cleans up background noise before uploading a voice sample for generation. Useful for noisy or low-quality recordings.
+* **Match Item Length to Generated Content** – available in **Take Text from Item Notes** and **Take Audio Voice from Items** modes. When enabled, the script adjusts item length to fit the generated audio. If disabled, item length remains unchanged.
+
+Additionally, the script allows you to check your subscription balance directly from REAPER. Simply click **Check Balance**.
+
+<p align="center">
+    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/ai-11-labs-voice/image6.png" alt="Pitch tool preview" width="550"/>
+</p>
+
