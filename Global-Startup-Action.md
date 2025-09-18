@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/core-bg/preview.png" alt="Global startup action" width="320"/>
+    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/core-bg/preview.png" alt="Global startup action" width="400"/>
 </p>
 
 
