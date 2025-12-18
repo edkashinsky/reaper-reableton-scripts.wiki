@@ -12,11 +12,13 @@ This function has many useful perks that processed in real-time:
 3. **Automatically limit zoom to size of project**. Max zoom level limits by the farthest item in the project.
 4. **Automatically focus to MIDI editor when you click on an item**. When you single click on item, you see only one MIDI editor and focus on this particular item.
 5. **Auto-Switch playback via selected track in Media Explorer**. If you use previewing in the "Play through the first selected track" mode in Media Explorer and want playback to follow the currently selected track.
-6. **Automatically highlight buttons**. This option highlights toolbar buttons in real-time. This applies to scripts: 'ek_Toggle preserve pitch for selected items', 'ek_Toggle trim mode for selected trackes', 'ek_Toggle monitoring fx plugin'
-7. **Toggle monitoring fx slots in exclusive mode**. If you use spectrum correction plugins (such as Realphones, Sonarworks Reference 4, SoundID Reference and etc.) on Monitoring FX when using headphones, you can always see if the plugin is enabled. For using it, add script 'ek_Toggle monitoring FX on slot 1-5' to your toolbar and this button will be highlighted automatically when the plugin on monitoring FX in particular slot is enabled.
-8. **Different sample rate for recording**. This option useful for sound designers, who usually uses 48kHz and forget to increase the sampling rate before recording to get better recording quality.
-9. **Dark mode theme**. If you want to turn on special dark theme in night hours, you can use this feature
-10. **Additional global startup action**. If you have your own action on startup, you can specified command Id and it will be executed on startup.
+6. **Stop preview in Media Explorer when playback started**. This option stops preview in Media Explorer, when main playback in arrange view is started
+7. **Keep only one open window per docker**. Inspired by Ableton. Helps keep things organized. Supports: Mixer, Video, MIDI Editor, Media Explorer, FX Browser, Region Manager, Render Matrix, Project Bay, Loudness. \nInstall the 'ek_Toggle Docker Window' script for quick shortcut.
+7. **Automatically highlight buttons**. This option highlights toolbar buttons in real-time. This applies to scripts: 'ek_Toggle preserve pitch for selected items', 'ek_Toggle trim mode for selected trackes', 'ek_Toggle monitoring fx plugin'
+8. **Toggle monitoring fx slots in exclusive mode**. If you use spectrum correction plugins (such as Realphones, Sonarworks Reference 4, SoundID Reference and etc.) on Monitoring FX when using headphones, you can always see if the plugin is enabled. For using it, add script 'ek_Toggle monitoring FX on slot 1-5' to your toolbar and this button will be highlighted automatically when the plugin on monitoring FX in particular slot is enabled.
+9. **Different sample rate for recording**. This option useful for sound designers, who usually uses 48kHz and forget to increase the sampling rate before recording to get better recording quality.
+10. **Dark mode theme**. If you want to turn on special dark theme in night hours, you can use this feature
+11. **Additional global startup action**. If you have your own action on startup, you can specified command Id and it will be executed on startup.
 
 
 # Installation

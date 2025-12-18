@@ -1,3 +1,17 @@
-The script inspired by Ableton and toggles the visibility of the selected docker window. It hides the window on the first run and shows it again on the next run. That's simple!
+![Preview](https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/toggle-docker/preview.png)
 
-The docker can contain any REAPER windows. The script provides four slot versions to support separate shortcuts for different dockers.
+# Introduction
+
+This script was inspired by Ableton’s workflow. It’s very convenient to be able to hide a docker with all the windows inside it with a single click, and just as convenient to show it again with another click. That’s exactly how this script works. Simple as that!
+
+![Image1](https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/toggle-docker/image1.gif)
+
+
+# Installation
+
+When you run the script for the first time, it will ask you to specify which exact docker should be controlled. Simply select the required one and click OK.
+Please note: if you change the docker’s position—for example, dock it in a different place—you will need to run the setup again.
+
+# Note
+
+If you want to have only one active window in the docker (with all others closing automatically), like in Ableton, I recommend using my other script, Global Startup Action, where this option can be enabled.
