@@ -1,4 +1,6 @@
-![Preview](https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/toggle-docker/preview.png)
+<p align="center">
+    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/toggle-docker/preview.png" alt="Pitch tool preview" width="400"/>
+</p>
 
 # Introduction
 
