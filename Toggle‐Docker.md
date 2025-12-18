@@ -16,4 +16,4 @@ Please note: if you change the docker’s position—for example, dock it in a d
 
 # Note
 
-If you want to have only one active window in the docker (with all others closing automatically), like in Ableton, I recommend using my other script, Global Startup Action, where this option can be enabled.
+If you want to have only one active window in the docker (with all others closing automatically), like in Ableton, I recommend using my other script, [Global Startup Action](https://github.com/edkashinsky/reaper-reableton-scripts/wiki/Global-Startup-Action), where this option can be enabled.
