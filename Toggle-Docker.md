@@ -14,7 +14,7 @@ This script was inspired by Ableton’s workflow. It’s very convenient to be a
 1. Install [Core modules](https://github.com/edkashinsky/reaper-reableton-scripts/wiki/Installation)
 2. Open **Extensions** -> **ReaPack** -> **Browse Packages** in the menu bar
 3. Find and install **ek_Toggle Docker**
-4. Execute script **ek_Toggle Docker** in the action list.
+4. Execute any slot-script (for example: **ek_Toggle Docker (slot 1)**) in the action list.
 5. Enter licence or start trial for 14 days and restart the script. You can get license key [here](https://ekscripts.gumroad.com/l/toggle-docker). It's free!
 6. When you run the script for the first time, it will ask you to specify which exact docker should be controlled. Simply select the required one and click OK.
 
