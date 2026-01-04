@@ -11,9 +11,17 @@ This script was inspired by Ableton’s workflow. It’s very convenient to be a
 
 # Installation
 
-When you run the script for the first time, it will ask you to specify which exact docker should be controlled. Simply select the required one and click OK.
-Please note: if you change the docker’s position—for example, dock it in a different place—you will need to run the setup again.
+1. Install [Core modules](https://github.com/edkashinsky/reaper-reableton-scripts/wiki/Installation)
+2. Open **Extensions** -> **ReaPack** -> **Browse Packages** in the menu bar
+3. Find and install **ek_Toggle Docker**
+4. Execute script **ek_Toggle Docker** in the action list.
+5. Enter licence or start trial for 14 days and restart the script. You can get license key [here](https://ekscripts.gumroad.com/l/toggle-docker). It's free!
+6. When you run the script for the first time, it will ask you to specify which exact docker should be controlled. Simply select the required one and click OK.
 
-# Note
+Please note: if you change the docker’s position — for example, dock it in a different place — you will need to run the setup again.
 
-If you want to have only one active window in the docker (with all others closing automatically), like in Ableton, I recommend using my other script, [Global Startup Action](https://github.com/edkashinsky/reaper-reableton-scripts/wiki/Global-Startup-Action), where this option can be enabled.
+# Workflow
+
+For your convenience, the script has four slot versions for four different dockers. This should be more than enough, but if you need to manage a larger number of docker windows, feel free to contact me by [ek.scripts@hotmail.com](mailto:ek.scripts@hotmail.com).
+
+In addition: If you want to have only one active window in the docker (with all others closing automatically), like in Ableton, I recommend using my other script, [Global Startup Action](https://github.com/edkashinsky/reaper-reableton-scripts/wiki/Global-Startup-Action), where this option can be enabled.
