@@ -16,6 +16,10 @@ This is a script that allows you to monitor whether plugins on the monitoring bu
 
 # Workflow
 
+<p align="center">
+    <img src="https://raw.githubusercontent.com/wiki/edkashinsky/reaper-reableton-scripts/images/mon-fx-watcher/image1.png" alt="Monitoring FX Watcher preview" width="600"/>
+</p>
+
 The script has five slot versions for controlling the first five plugins on the monitoring bus. If you need to control the bypass state of a plugin whose position in the chain is higher than 5, use the custom slot version. Run it once to specify the plugin slot number on the monitoring bus.
 
 <p align="center">
